@@ -1,6 +1,6 @@
 # Qompress
 
-One simple interface to six standard lossless compressors — **Zstandard, Brotli, LZ4, zlib, gzip and Snappy** — in two forms:
+One simple interface to six standard lossless compressors - **Zstandard, Brotli, LZ4, zlib, gzip and Snappy** - in two forms:
 
 | Folder | What it is | Use it for |
 |---|---|---|
@@ -109,7 +109,7 @@ Throughput is **MiB of original input per second**. RAM is peak **whole-process 
 | Brotli 11 | 6,981,548 | 93.02% | 0.9 | 742.7 | 264.9 | 210.0 |
 | LZ4 | 18,645,753 | 81.35% | 796.0 | 1605.2 | 196.0 | 213.1 |
 
-### Qompress native C study — all six families
+### Qompress native C study - all six families
 
 100 generated cloud-event JSON files, **469,116 original bytes**. The frozen native C SDK study recorded seven standard settings plus three dictionary settings; all ten settings restored every test file exactly, with **zero failures**. The table below shows the seven standard settings. The licensed QStream container interoperability study is separate from this free package.
 
@@ -131,10 +131,10 @@ Throughput is **MiB of original input per second**. RAM is peak **whole-process 
 - Frozen measurement JSON is included under `benchmarks/` with raw file-level values and provenance. [View the published benchmark results](https://qytte.com/benchmarks).
 
 ## Go further with QStream Smart Builder
-Qompress uses each compressor as-is. **QStream Smart Builder** (licensed, not in this repository) trains a small, fixed profile from your typical files and shrinks already-compressed output much further on repeated data types — while keeping your existing compressor. Zstandard and zlib in `native/` already accept QStream dictionary exports with `--dict`. Trials: https://qytte.com/qstream
+Qompress uses each compressor as-is. **QStream Smart Builder** (licensed, not in this repository) trains a small, fixed profile from your typical files and shrinks already-compressed output much further on repeated data types - while keeping your existing compressor. Zstandard and zlib in `native/` already accept QStream dictionary exports with `--dict`. Trials: https://qytte.com/qstream
 
 ## Licence
-MIT — see LICENSE. Compressor libraries keep their own licences; see THIRD-PARTY-NOTICES.md.
+MIT - see LICENSE. Compressor libraries keep their own licences; see THIRD-PARTY-NOTICES.md.
 
 ## Make your data smaller. Store more. Go further with QStream.
 
