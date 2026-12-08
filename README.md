@@ -32,7 +32,7 @@ See **USER-GUIDE.md** for step-by-step instructions.
 | Archive density | Zstandard 19 | 92.96% reduction on ClickBench |
 | Established system compatibility | gzip / zlib | Standard DEFLATE-based formats |
 
-## Quick start — native C
+## Quick start - native C
 ```bash
 # Ubuntu / Debian
 sudo apt install build-essential libzstd-dev libbrotli-dev liblz4-dev libsnappy-dev zlib1g-dev
@@ -45,7 +45,7 @@ cd native && ./build.sh
 ./qompress -d --codec zstd input.json.zst restored.json
 ```
 
-## Quick start — JavaScript
+## Quick start - JavaScript
 ```bash
 npm install
 npm run dev     # open the local page, pick a file and compressors
